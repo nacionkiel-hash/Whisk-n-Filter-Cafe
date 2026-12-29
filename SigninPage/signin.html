@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in | Store Ordering</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="ticket">
+    <section id="signInView">
+      <h1>Order here, pay at the counter</h1>
+      <p>No account needed to order.</p>
+      <button type="button" id="guestBtn" class="primary">Continue as guest</button>
+
+      <div class="tear"><span>or sign in</span></div>
+
+      <form id="signInForm" novalidate>
+        <label for="username">Username</label>
+        <input id="username" class="signup" autocomplete="username">
+        <label for="password">Password</label>
+        <input id="password" type="password" class="signup" autocomplete="current-password">
+        <label class="check"><input type="checkbox" id="showPw"> Show password</label>
+        <p id="message" class="message" role="alert"></p>
+        <button type="submit" class="secondary">Sign in</button>
+      </form>
+    </section>
+
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

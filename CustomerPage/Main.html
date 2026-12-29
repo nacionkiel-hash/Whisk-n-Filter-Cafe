@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Page</title>
+  <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+  <header class="top">
+  <h1>Whisk n Filters</h1>
+  <a href="../SigninPage/signin.html" class="back">← Return</a>
+</header>
+
+  <nav id="categories">
+    <button type="button" data-category="Coffee">Coffee</button>
+    <button type="button" data-category="Pastries">Pastries</button>
+    <button type="button" data-category="Snacks">Snacks</button>
+  </nav>
+
+  <label id="typeRow">Type
+    <select id="type">
+      <option>Matcha</option>
+      <option selected>Classic</option>
+      <option>Signature</option>
+    </select>
+  </label>
+
+  <ul id="items"></ul>
+
+  <h2>Your order</h2>
+  <ol id="cart"></ol>
+  <p>Total: ₱<span id="total">0</span></p>
+  <button type="button" id="placeOrder" disabled>Place order</button>
+  <p id="code" role="status"></p>
+
+  <script src="menu.js"></script>
+</body>
+</html>
